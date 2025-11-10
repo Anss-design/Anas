@@ -68,6 +68,27 @@ footer {
     pointer-events: none;
 }
 
+@media (max-width: 1024px) {
+    .footer-text {
+        margin: 0 4vw;
+        font-size: 1.5vw;
+        border-top: var(--border-footer);
+        margin-top: 12px;
+    }
+
+    .footer-btn {
+        padding: 12px 0;
+        width: 30vw;
+    }
+
+    .footer-buttons {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        margin-bottom: 15px;
+    }
+}
 
 @media (max-width: 375px) {
     .footer-text {
@@ -136,3 +157,4 @@ footer {
         margin-bottom: 15px;
     }
 }
+

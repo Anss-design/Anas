@@ -206,6 +206,7 @@ function menu_section() {
         setTimeout(() => {
             menuIconChange.className = fullMenu.classList.contains('active') ? 'ri-close-fill' : 'ri-menu-line';
             menuIconChange.style.opacity = "1"; // Fade in the new icon
+            menuIconChange.style.zIndex = 101;
         }, 200); // Change icon after fade out
     });
 
@@ -218,6 +219,7 @@ function menu_section() {
             setTimeout(() => {
                 menuIconChange.className = 'ri-menu-line';
                 menuIconChange.style.opacity = "1";
+                menuIconChange.style.zIndex = 101;
             }, 200);
         });
     }
@@ -235,6 +237,7 @@ function menu_section() {
             setTimeout(() => {
                 menuIconChange.className = 'ri-menu-line';
                 menuIconChange.style.opacity = "1";
+                menuIconChange.style.zIndex = 101;
             }, 200);
         }
     });

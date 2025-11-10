@@ -55,6 +55,25 @@
     font-size: 1.8;
 }
 
+@media (max-width: 1024px) {
+    .con-content p {
+        font-size: 4vw;
+    }
+
+    .con-content h2 {
+        font-size: 7vw;
+        padding: 0 2vw;
+    }
+
+    .con-details {
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        width: 100%;
+        font-size: 2.5vw;
+    }
+}
+
 @media (max-width: 375px) {
     .con-content p {
         font-size: 7vw;

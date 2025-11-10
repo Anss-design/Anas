@@ -313,6 +313,37 @@
     } */
 }
 
+@media (max-width: 1024px) {
+    #skills {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-direction: column;
+        gap: 8vw;
+        min-height: 60vh;
+        background: url("./img/bg.png");
+        background-repeat: no-repeat;
+        background-size: contain;
+        background-position: center bottom;
+        background-position: 0% 70%;
+        background-color: black;
+    }
+    .hex-container {
+        position: relative;
+        min-width: 1150px;
+        min-height: 580px;
+        z-index: 60;
+    }
+    .skills-right {
+        width: 60%;
+        position: relative;
+        display: flex;
+        align-items: center;
+        /* justify-content: center; */
+        overflow: hidden;
+    }
+}
+
 @media (max-width: 480px) {
     #skills {
         display: flex;
@@ -452,6 +483,7 @@
         font-size: 2.8vw;
     }
 }
+
 
 @media (max-width: 768px) {
     #skills {
