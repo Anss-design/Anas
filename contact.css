@@ -1,0 +1,113 @@
+:root {
+    --bg-color: #ffffff;
+    --text-color: #000000;
+    --shadow-color: rgba(0, 0, 0, 0.596);
+    --icon-color: #ffffff;
+    --invert-filter: invert(0);
+    --hex-color: rgba(255, 255, 255, 0.1);
+    --skills-text: linear-gradient(to left, #777777 0%, #FFFFFF 30%);
+    --border-footer: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.dark-mode {
+    --bg-color: #000000;
+    --text-color: #ffffff;
+    --shadow-color: rgba(255, 255, 255, 0.507);
+    --icon-color: #000000;
+    --invert-filter: invert(1);
+    --hex-color: rgba(0, 0, 0, 0.144);
+    --skills-text: linear-gradient(to left, #FFFFFF 0%, black 20%);
+    --border-footer: 1px solid rgba(17, 17, 17, 0.555);
+}
+
+.contact {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    min-height: 30%;
+    font-family: Outfit;
+    text-align: center;
+    gap: 2vw;
+    padding: 5vw 0;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+}
+
+.con-content p {
+    font-size: 2.3vw;
+}
+.con-content h2 {
+    font-size: 5vw;
+}
+
+.con-content span {
+    color: #777777;
+}
+
+.con-details {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 30%;
+    color: #777777;
+    font-size: 1.8;
+}
+
+@media (max-width: 375px) {
+    .con-content p {
+        font-size: 7vw;
+    }
+    .con-content h2 {
+        font-size: 10vw;
+        padding: 0 2vw;
+    }
+
+    .con-details {
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        width: 100%;
+        font-size: 3.8vw;
+    }
+}
+
+@media (max-width: 480px) {
+    .con-content p {
+        font-size: 6vw;
+    }
+
+    .con-content h2 {
+        font-size: 9vw;
+        padding: 0 2vw;
+    }
+
+    .con-details {
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        width: 100%;
+        font-size: 3.5vw;
+    }
+}
+
+@media (max-width: 768px) {
+    .con-content p {
+        font-size: 4vw;
+    }
+
+    .con-content h2 {
+        font-size: 7vw;
+        padding: 0 2vw;
+    }
+
+    .con-details {
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        width: 100%;
+        font-size: 2.5vw;
+    }
+}
+

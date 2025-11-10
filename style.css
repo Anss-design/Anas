@@ -1,0 +1,332 @@
+@font-face {
+    font-family: 'mianheading';
+    src: url('../fonts/AquireBold-8Ma60.otf') format('woff2'),
+}
+
+@font-face {
+    font-family: 'signatrue';
+    src: url('../fonts/HumanistSignatureDemo-2OM83.ttf'),
+}
+
+
+:root {
+    --bg-color: #ffffff;
+    --text-color: #000000;
+    --shadow-color: rgba(0, 0, 0, 0.596);
+    --icon-color: #ffffff;
+    --invert-filter: invert(0);
+    --hex-color: rgba(255, 255, 255, 0.1);
+    --skills-text: linear-gradient(to left, #777777 0%, #FFFFFF 30%);
+    --border-footer: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.dark-mode {
+    --bg-color: #000000;
+    --text-color: #ffffff;
+    --shadow-color: rgba(255, 255, 255, 0.507);
+    --icon-color: #000000;
+    --invert-filter: invert(1);
+    --hex-color: rgba(0, 0, 0, 0.144);
+    --skills-text: linear-gradient(to left, #FFFFFF 0%, black 20%);
+    --border-footer: 1px solid rgba(17, 17, 17, 0.555);
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+/* Hide Scrollbar for Firefox */
+html {
+    scrollbar-width: none;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+a:-webkit-any-link {
+    text-decoration: none;
+    list-style: none;
+    color: var(--text-color);
+}
+
+body {
+    background-color: var(--bg-color);
+    /* color: #1a202c; */
+    transition: background-color 0.5s ease-in-out, color 0.5s ease-in-out;
+}
+
+main {
+    width: 100vw;
+    min-height: 100vh;
+    position: relative
+}
+
+header {
+    width: 100%;
+    padding: 1.2rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--bg-color);
+    box-shadow: 0 1px 8px var(--shadow-color);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 99;
+    transition: background-color 0.5s ease-in-out, color 0.5s ease-in-out;
+}
+
+.logo {
+    font-family: signatrue;
+    color: var(--text-color);
+}
+
+nav ul {
+    display: flex;
+    gap: 3rem;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    list-style: none;
+    font-family: Outfit;
+    font-size: 1.1rem;
+}
+
+nav a:hover {
+    color: gray;
+}
+
+
+.switch {
+    font-size: 17px;
+    position: relative;
+    display: inline-block;
+    width: 4em;
+    height: 2.2em;
+    border-radius: 30px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Hide default HTML checkbox */
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+/* The slider */
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #2a2a2a;
+    transition: 0.4s;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 1.2em;
+    width: 1.2em;
+    border-radius: 20px;
+    left: 0.5em;
+    bottom: 0.5em;
+    transition: 0.4s;
+    transition-timing-function: cubic-bezier(0.81, -0.04, 0.38, 1.5);
+    box-shadow: inset 8px -4px 0px 0px #fff;
+}
+
+.switch input:checked+.slider {
+    background-color: #00a6ff;
+}
+
+.switch input:checked+.slider:before {
+    transform: translateX(1.8em);
+    box-shadow: inset 15px -4px 0px 15px #ffcf48;
+}
+
+.star {
+    background-color: #fff;
+    border-radius: 50%;
+    position: absolute;
+    width: 5px;
+    transition: all 0.4s;
+    height: 5px;
+}
+
+.star_1 {
+    left: 2.5em;
+    top: 0.5em;
+}
+
+.star_2 {
+    left: 2.2em;
+    top: 1.2em;
+}
+
+.star_3 {
+    left: 3em;
+    top: 0.9em;
+}
+
+.switch input:checked~.slider .star {
+    opacity: 0;
+}
+
+.cloud {
+    width: 3.5em;
+    position: absolute;
+    bottom: -1.4em;
+    left: -1.1em;
+    opacity: 0;
+    transition: all 0.4s;
+}
+
+.switch input:checked~.slider .cloud {
+    opacity: 1;
+}
+
+/* =========================================================================================================================== */
+/* Button */
+
+.cssbuttons-io-button {
+    background: var(--text-color);
+    color: var(--bg-color);
+    font-family: inherit;
+    padding: 0.35em;
+    padding-left: 1.2em;
+    font-size: 17px;
+    font-family: Outfit;
+    font-weight: 400;
+    border-radius: 30px;
+    border: none;
+    letter-spacing: 0.05em;
+    display: flex;
+    align-items: center;
+    box-shadow: inset 0 0 1.6em -0.6em var(--text-color);
+    overflow: hidden;
+    position: relative;
+    height: 2.8em;
+    padding-right: 3.3em;
+    cursor: pointer;
+}
+
+.cssbuttons-io-button .icon {
+    background: var(--bg-color);
+    margin-left: 1em;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 2.2em;
+    width: 2.2em;
+    border-radius: 30px;
+    box-shadow: 0.1em 0.1em 0.6em 0.2em var(--text-color);
+    right: 0.3em;
+    transition: all 0.3s;
+}
+
+.cssbuttons-io-button:hover .icon {
+    width: calc(100% - 0.6em);
+}
+
+.cssbuttons-io-button .icon svg {
+    width: 1.1em;
+    transition: transform 0.3s;
+    color: var(--text-color);
+}
+
+.cssbuttons-io-button:hover .icon svg {
+    transform: translateX(0.1em);
+}
+
+.cssbuttons-io-button:active .icon {
+    transform: scale(0.95);
+}
+
+
+/* =========================================================================================================================== */
+/* =========================================================================================================================== */
+/* circle animation */
+.circle-container {
+    position: absolute;
+    bottom: 5vw;
+    right: 2vw;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    /* background-color: #e5e5e5; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); */
+    font-family: Outfit;
+    font-weight: 400;
+    overflow: hidden;
+    z-index: 1;
+}
+
+/* Rotating Text */
+.text-circle {
+    overflow: hidden;
+    color: var(--text-color);
+}
+
+.text-circle svg {
+    /* position: absolute; */
+    width: 100%;
+    height: 100%;
+    transform: rotate(0deg);
+    animation: rotateText 8s linear infinite;
+}
+
+.text-circle text {
+    fill: var(--text-color);
+}
+
+
+/* Rotation Animation */
+@keyframes rotateText {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(10px);
+        /* Moves down */
+    }
+}
+
+/* Center Arrow */
+.arrow {
+    font-size: 36px;
+    position: absolute;
+    color: var(--text-color);
+    animation: bounce 1.5s infinite ease-in-out;
+}
+
+/* ========================================================================================================= */
+
+

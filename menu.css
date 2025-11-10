@@ -1,0 +1,156 @@
+:root {
+    --bg-color: #ffffff;
+    --text-color: #000000;
+    --shadow-color: rgba(0, 0, 0, 0.596);
+    --icon-color: #ffffff;
+    --invert-filter: invert(0);
+    --hex-color: rgba(255, 255, 255, 0.1);
+    --skills-text: linear-gradient(to left, #777777 0%, #FFFFFF 30%);
+    --border-footer: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.dark-mode {
+    --bg-color: #000000;
+    --text-color: #ffffff;
+    --shadow-color: rgba(255, 255, 255, 0.507);
+    --icon-color: #000000;
+    --invert-filter: invert(1);
+    --hex-color: rgba(0, 0, 0, 0.144);
+    --skills-text: linear-gradient(to left, #FFFFFF 0%, black 20%);
+    --border-footer: 1px solid rgba(17, 17, 17, 0.555);
+}
+
+/* MENU CONTAINER */
+#menu-container {
+    width: 100%;
+    height: 100vh;
+    background-color: var(--bg-color);
+    position: fixed;
+    z-index: 100;
+    top: -100%;
+    transition: all ease-in-out 0.6s;
+    opacity: 0;
+    visibility: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    flex-direction: column;
+    text-align: center;
+}
+
+/* Show menu when active */
+#menu-container.active {
+    top: 0;
+    opacity: 1;
+    visibility: visible;
+}
+
+/* MENU PAGES */
+.menu-pages {
+    font-size: 5.3vw;
+    text-transform: uppercase;
+}
+
+.menu-pages a {
+    text-decoration: none;
+    color: var(--text-color);
+    display: inline-block;
+    position: relative;
+    padding-bottom: 5px;
+    transition: color 0.3s ease-in-out;
+    font-family: Outfit;
+    font-weight: 900;
+}
+
+.menu-pages a:hover {
+    color: #777777;
+}
+
+
+/* MENU ICON */
+.menu-icon {
+    position: fixed;
+    top: 25px;
+    right: 20px;
+    font-size: 30px;
+    cursor: pointer;
+    z-index: 101;
+    color: var(--text-color);
+}
+
+.icons {
+    display: none;
+    color: var(--text-color);
+}
+
+.menu-icon {
+    display: none;
+}
+
+.menu-icon {
+    transition: transform 0.3s ease-in-out;
+}
+
+.menu-icon i {
+    transition: opacity 0.2s ease-in-out;
+}
+
+.menu-icon.rotate {
+    transform: rotate(180deg);
+}
+
+
+@media (max-width:480px) {
+
+    .icons,
+    .menu-icon {
+        display: block;
+        font-size: 6.5vw;
+        /* z-index: 101; */
+    }
+
+    .menu-icon {
+        top: 20px;
+        right: 20px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    header {
+        padding: 1rem 3.3rem .8rem 2rem;
+    }
+
+    .logo {
+        font-size: 6.5vw;
+    }
+
+}
+
+@media (max-width: 768px) {
+    .icons,
+    .menu-icon {
+        display: block;
+        font-size: 5vw;
+        /* z-index: 101; */
+    }
+
+    .menu-icon {
+        top: 25px;
+        right: 25px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    header {
+        padding: 1.2rem 4rem 1rem 3rem;
+    }
+
+    .logo {
+        font-size: 5.5vw;
+    }
+}

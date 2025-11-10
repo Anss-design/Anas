@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Anas</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll/dist/locomotive-scroll.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="loader.css">
+    <link rel="stylesheet" href="menu.css">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="work.css">
+    <link rel="stylesheet" href="skills.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="hero1.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll/dist/locomotive-scroll.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+</head>
+
+<body>
+    <div class="loading-screen">
+        <svg viewBox="0 0 600 150">
+            <text x="50%" y="50%" class="handwriting signature loading-text">Crafting Digital Experiences...</text>
+        </svg>
+        <div class="loading-bar">
+            <div class="loading-bar-inner"></div>
+        </div>
+    </div>
+
+    <div id="menu-container">
+        <div class="menu-pages">
+            <h2><a href="#">Home</a></h2>
+            <h2><a href="#">About Me</a></h2>
+            <h2><a href="#">Selected Works</a></h2>
+            <h2><a href="#">What I Do</a></h2>
+            <h2><a href="#">Contact</a></h2>
+        </div>
+    </div>
+
+    <div class="menu-icon">
+        <i class="ri-menu-line"></i>
+    </div>
+
+    <header>
+        <h1 class="logo">MA.</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#works">Selected Works</a></li>
+                <li><a href="#skills">What I Do</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="icons">
+            <span class="menu-icon">
+                <i class="ri-menu-line"></i>
+            </span>
+        </div>
+        <label class="switch">
+            <input checked="true" id="checkbox" type="checkbox" />
+            <span class="slider">
+                <div class="star star_1"></div>
+                <div class="star star_2"></div>
+                <div class="star star_3"></div>
+                <svg viewBox="0 0 16 16" class="cloud_1 cloud">
+                    <path transform="matrix(.77976 0 0 .78395-299.99-418.63)" fill="#fff"
+                        d="m391.84 540.91c-.421-.329-.949-.524-1.523-.524-1.351 0-2.451 1.084-2.485 2.435-1.395.526-2.388 1.88-2.388 3.466 0 1.874 1.385 3.423 3.182 3.667v.034h12.73v-.006c1.775-.104 3.182-1.584 3.182-3.395 0-1.747-1.309-3.186-2.994-3.379.007-.106.011-.214.011-.322 0-2.707-2.271-4.901-5.072-4.901-2.073 0-3.856 1.202-4.643 2.925">
+                    </path>
+                </svg>
+            </span>
+        </label>
+    </header>
+
+    <main class="portfolio-content" data-scroll-container>
+
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p><span class="hand">👋</span>Hi! There, i’m Muhammad Anss,</p>
+                <div class="typing-text-container"><h2 class="typing-text">Frontend Developer<br> <span>UI UX Designer</span></h2></div>
+                <p class="herop">I turn ideas into immersive web experiences through modern design<br>and flawless
+                    frontend development.</p>
+                <button class="cssbuttons-io-button">
+                    Let's Talk
+                    <div class="icon">
+                        <svg height="24" width="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M0 0h24v24H0z" fill="none"></path>
+                            <path d="M16.172 11l-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1.414-1.414L16.172 13H4v-2z"
+                                fill="currentColor"></path>
+                        </svg>
+                    </div>
+                </button>
+
+                <div class="circle-container">
+                    <!-- Rotating Text -->
+                    <div class="text-circle">
+                        <svg class="" viewBox="0 0 200 200">
+                            <defs>
+                                <path id="circlePath" d="M 100, 100
+                                        m -80, 0
+                                        a 80,80 0 1,1 160,0
+                                        a 80,80 0 1,1 -160,0" />
+                            </defs>
+                            <text font-size="14" font-weight="bold" letter-spacing="5">
+                                <textPath href="#circlePath" startOffset="0%">
+                                    - M Y&nbsp; P R O J E C T S - M Y&nbsp; P R O J E C T S
+                                </textPath>
+                            </text>
+                        </svg>
+                    </div>
+
+                    <!-- Center Arrow -->
+                    <i class="ri-arrow-down-line arrow"></i>
+                </div>
+            </div>
+            <img src="./SVG/Ellipse 974.svg" alt="">
+            <img src="./SVG/Ellipse 975.svg" alt="">
+        </section>
+
+        <section id="about">
+            <div class="about-left">
+                <h2>About Me</h2>
+                <p style="font-weight: 700;">Hello! I'm Muhammad Anas, a passionate web developer and creative designer
+                    dedicated to crafting visually stunning and highly functional digital experiences. With a keen eye
+                    for detail and a deep understanding of user interaction, I bring ideas to life through code and
+                    design. My expertise spans front-end and back-end development, ensuring that every project I work on
+                    is not just aesthetically appealing but also seamless in functionality.</p>
+                <p>Whether it’s building dynamic websites, optimizing user interfaces, or integrating innovative
+                    elements like 3D visuals and animations, I always strive to push the boundaries of digital
+                    creativity. Every project is a new opportunity to innovate, inspire, and create meaningful
+                    experiences that leave a lasting impact.</p>
+                <button id="about-btn" class="cssbuttons-io-button">
+                    Let's Talk
+                    <div class="icon">
+                        <svg height="24" width="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M0 0h24v24H0z" fill="none"></path>
+                            <path d="M16.172 11l-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1.414-1.414L16.172 13H4v-2z"
+                                fill="currentColor"></path>
+                        </svg>
+                    </div>
+                </button>
+            </div>
+            <div class="about-right">
+                <img src="./SVG/coding-2-31.svg" alt="">
+                <p>A multidisciplinary designer harnessing the power of design to achieve online goals.</p>
+            </div>
+            <button id="about-btn" class="cssbuttons-io-button about-btn2">
+                Let's Talk
+                <div class="icon">
+                    <svg height="24" width="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M0 0h24v24H0z" fill="none"></path>
+                        <path d="M16.172 11l-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1.414-1.414L16.172 13H4v-2z"
+                            fill="currentColor"></path>
+                    </svg>
+                </div>
+            </button>
+        </section>
+
+        <section id="works" class="works">
+            <h2>Selected Works</h2>
+            <div class="projects">
+                <div class="project">
+                    <div class="image">
+                        <video src="./img/Two Good Co - Google Chrome 2025-03-19 19-48-38.mp4" preload="auto" muted loop playsinline
+                            autoplay></video>
+                    </div>
+                    <div class="project-name-view">
+                        <div class="pro-name">
+                            <h3>clone of Two Good</h3>
+                            <h4>Charity & e-commerce site</h4>
+                        </div>
+                        <div class="pro-view">
+                            <span>Visit Website</span>
+                            <i class="ri-arrow-right-line arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="project">
+                    <div class="image">
+                        <video src="./img/Sundown Studio - Google Chrome 2025-03-19 19-50-28.mp4" preload="auto" muted loop playsinline
+                            autoplay></video>
+                    </div>
+                    <div class="project-name-view">
+                        <div class="pro-name">
+                            <h3>Clone of Sundown Studio</h3>
+                            <h4>Creative Agency Website</h4>
+                        </div>
+                        <div class="pro-view">
+                            <span>Visit Website</span>
+                            <i class="ri-arrow-right-line arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="project">
+                    <div class="image">
+                        <video src="./img/Two Good Co - Google Chrome 2025-03-19 19-48-38.mp4" preload="auto" muted loop playsinline
+                            autoplay></video>
+                    </div>
+                    <div class="project-name-view">
+                        <div class="pro-name">
+                            <h3>clone of Two Good</h3>
+                            <h4>Charity & e-commerce site</h4>
+                        </div>
+                        <div class="pro-view">
+                            <span>Visit Website</span>
+                            <i class="ri-arrow-right-line arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="project">
+                    <div class="image">
+                        <video src="./img/Sundown Studio - Google Chrome 2025-03-19 19-50-28.mp4" preload="auto" muted loop playsinline
+                            autoplay></video>
+                    </div>
+                    <div class="project-name-view">
+                        <div class="pro-name">
+                            <h3>Clone of Sundown Studio</h3>
+                            <h4>Creative Agency Website</h4>
+                        </div>
+                        <div class="pro-view">
+                            <span>Visit Website</span>
+                            <i class="ri-arrow-right-line arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <div class="skills-left">
+                <h2>What I Do!</h2>
+                <h1>My Specializations and Key Skills</h1>
+            </div>
+            <div class="skills-right">
+                <div class="hex-container">
+                    <div class="hex hex-1"><img id="themeIcon" src="./SVG/html.svg" alt="icon">
+                        <p>HTML</p>
+                    </div>
+                    <div class="hex hex-2"><img id="themeIcon" src="./SVG/css.svg" alt="icon">
+                        <p>CSS</p>
+                    </div>
+                    <div class="hex hex-3"><img id="themeIcon" src="./SVG/js.svg" alt="icon">
+                        <p>JS</p>
+                    </div>
+                    <div class="hex hex-4"><img id="themeIcon" src="./SVG/bootstrap.svg" alt="icon">
+                        <p>BootStrap</p>
+                    </div>
+                    <div class="hex hex-5"><img id="themeIcon" src="./SVG/github.svg" alt="icon">
+                        <p>Github</p>
+                    </div>
+                    <div class="hex hex-6"><img id="themeIcon" src="./SVG/figma.svg" alt="icon">
+                        <p>Figma</p>
+                    </div>
+                    <div class="hex hex-7"><img id="themeIcon" src="./SVG/noun-graphic-design-6340966.svg" alt="icon">
+                        <p>Web Design</p>
+                    </div>
+                    <div class="hex hex-8"><img id="themeIcon" src="./SVG/python.svg" alt="icon">
+                        <p>Python</p>
+                    </div>
+                    <div class="hex hex-9"><img id="themeIcon" src="./SVG/reactjs.svg" alt="icon">
+                        <p>React.js</p>
+                    </div>
+                    <div class="hex hex-10"><img id="themeIcon" src="./SVG/tailwind.svg" alt="icon">
+                        <p>Tailwind</p>
+                    </div>
+                    <div class="hex hex-11"><img id="themeIcon" src="./SVG/typescript.svg" alt="icon">
+                        <p>TypeScript</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="con-content">
+                <p>Contact</p>
+                <h2>Let’s Build <span>Something Amazing!</span></h2>
+            </div>
+            <div class="con-details">
+                <p>(+92) 301 2311459</p>
+                <p>ansssaleem.nws@gmail.com</p>
+            </div>
+        </section>
+
+        <footer>
+            <div class="footer-content">
+                <p class="follow-text">Follow me on</p>
+                <div class="footer-buttons">
+                    <a href="https://linkedin.com/in/yourprofile" target="_blank" class="footer-btn">LinkedIn</a>
+                    <a href="https://instagram.com/yourprofile" target="_blank" class="footer-btn">Instagram</a>
+                    <a href="https://www.fiverr.com/yourprofile" target="_blank" class="footer-btn">Fiverr</a>
+                    <a href="https://www.upwork.com/freelancers/~yourprofile" target="_blank"
+                        class="footer-btn">Upwork</a>
+                </div>
+                <p class="footer-text">© 2025 Muhammad Anas | Transforming Concepts into Seamless Websites.</p>
+                <img src="./img/Ellipse 984.png" alt="">
+            </div>
+        </footer>
+
+    </main>
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+
+</html>

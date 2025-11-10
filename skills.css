@@ -1,0 +1,604 @@
+:root {
+    --bg-color: #ffffff;
+    --text-color: #000000;
+    --shadow-color: rgba(0, 0, 0, 0.596);
+    --icon-color: #ffffff;
+    --invert-filter: invert(0);
+    /* --hex-color: rgba(255, 255, 255, 0.1); */
+    /* --skills-text: linear-gradient(to left, #777777 0%, #FFFFFF 30%); */
+    --border-footer: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.dark-mode {
+    --bg-color: #000000;
+    --text-color: #ffffff;
+    --shadow-color: rgba(255, 255, 255, 0.507);
+    --icon-color: #000000;
+    /* --invert-filter: invert(1); */
+    /* --hex-color: rgba(0, 0, 0, 0.144); */
+    /* --skills-text: linear-gradient(to left, #FFFFFF 0%, black 20%); */
+    --border-footer: 1px solid rgba(17, 17, 17, 0.555);
+}
+
+
+#skills {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30vw;
+    min-height: 70vh;
+    background: url("./img/bg.png");
+    background-repeat: no-repeat;
+    background-size: 40%;
+    background-position: right bottom;
+    background-position: 80% 10%;
+    background-color: black;
+}
+
+.skills-left {
+    width: 40%;
+    margin-left: 5vw;
+    font-family: Outfit;
+    color: white;
+}
+
+.skills-left h1 {
+    font-size: 5vw;
+    background: #777777;
+    background: linear-gradient(to left, #777777 0%, #FFFFFF 30%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.skills-right {
+    width: 40%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    /* background-color: #ffcf48; */
+    padding-top: 10vw;
+}
+
+.skills-right>svg {
+    position: absolute;
+    top: 15vw;
+    left: 5vw;
+}
+
+
+/* ================================================================================================== */
+/* skill hex shapes */
+.hex-container {
+    position: relative;
+    min-width: 800px;
+    min-height: 700px;
+    z-index: 5;
+}
+
+.hex svg {
+    filter: invert(0) !important;
+    transition: filter 0.3s ease-in-out;
+    width: 55px;
+}
+
+.hex p {
+    position: absolute;
+    bottom: 10px;
+    font-family: Outfit;
+    color: white;
+}
+
+.hex {
+    /* width: 135px; */
+    height: 120px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    color: white;
+    font-weight: bold;
+    clip-path: polygon(50% -50%, 100% 50%, 50% 150%, 0 50%);
+    aspect-ratio: 1/cos(30deg);
+    transition: transform 0.3s ease-in-out;
+}
+
+
+.hex:hover {
+    transform: scale(1.1);
+}
+
+/* Positioning Hexagons */
+.hex-1 {
+    top: 75px;
+    left: 115px;
+}
+
+.hex-2 {
+    top: 140px;
+    left: 5px;
+}
+
+.hex-3 {
+    top: 10px;
+    left: 225px;
+}
+
+.hex-4 {
+    top: 205px;
+    left: 340px;
+}
+
+.hex-5 {
+    top: 270px;
+    left: 5px;
+}
+
+.hex-6 {
+    top: 140px;
+    left: 225px;
+}
+
+.hex-7 {
+    top: 205px;
+    left: 115px;
+}
+
+.hex-8 {
+    top: 335px;
+    left: 115px;
+}
+
+.hex-9 {
+    top: 270px;
+    left: 225px;
+}
+
+.hex-10 {
+    top: 400px;
+    left: 225px;
+}
+
+.hex-11 {
+    top: 335px;
+    left: 335px;
+}
+
+
+
+@media (max-width: 375px) {
+    #skills {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-direction: column;
+        gap: 10vw;
+        min-height: 60vh;
+        background: url("./img/bg.png");
+        background-repeat: no-repeat;
+        background-size: contain;
+        background-position: center bottom;
+        background-position: 0% 70%;
+        background-color: black;
+    }
+
+    .skills-left {
+        width: 100%;
+        text-align: center;
+        padding-top: 20vw;
+    }
+
+    .skills-left h1 {
+        font-size: 10vw;
+        padding-top: 4vw;
+        text-align: center;
+        background: #777777;
+        background: linear-gradient(to top, #777777 0%, #FFFFFF 30%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .skills-right {
+        width: 100%;
+        position: relative;
+        display: flex;
+        align-items: center;
+    }
+
+    .hex-container {
+        position: relative;
+        min-width: 800px;
+        min-height: 510px;
+        z-index: 5;
+    }
+
+    .hex {
+        /* width: 135px; */
+        height: 24vw;
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        position: absolute;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        flex-direction: column;
+        color: white;
+        font-weight: bold;
+        clip-path: polygon(50% -50%, 100% 50%, 50% 150%, 0 50%);
+        aspect-ratio: 1/cos(30deg);
+        transition: transform 0.3s ease-in-out;
+    }
+
+    /* html */
+    .hex-1 {
+        top: 24vw;
+        left: 24vw;
+    }
+
+    /* css */
+    .hex-2 {
+        top: 37.3vw;
+        left: 1.33vw;
+    }
+
+    /* js */
+    .hex-3 {
+        top: 10.67vw;
+        left: 46.67vw;
+    }
+
+    /* bs */
+    .hex-4 {
+        top: 50.67vw;
+        left: 69.33vw;
+    }
+
+    /* git */
+    .hex-5 {
+        top: 64vw;
+        left: 1.33vw;
+    }
+
+    /* figma */
+    .hex-6 {
+        top: 37.3vw;
+        left: 46.67vw;
+    }
+
+    /* web design */
+    .hex-7 {
+        top: 50.67vw;
+        left: 24vw;
+    }
+
+    /* python */
+    .hex-8 {
+        top: 77.3vw;
+        left: 24vw;
+    }
+
+    /* react */
+    .hex-9 {
+        top: 64vw;
+        left: 46.67vw;
+    }
+
+    /* tail */
+    .hex-10 {
+        top: 90.67vw;
+        left: 46.67vw;
+    }
+
+    /* TS */
+    .hex-11 {
+        top: 77.3vw;
+        left: 69.33vw;
+    }
+
+    .hex p {
+        position: absolute;
+        bottom: 7px;
+        font-family: Outfit;
+        color: white;
+        font-size: 3vw;
+    }
+
+    /* svg.themeSVG {
+        height: 100px;
+        width: 100px;
+    } */
+}
+
+@media (max-width: 480px) {
+    #skills {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-direction: column;
+        gap: 8vw;
+        min-height: 60vh;
+        background: url("./img/bg.png");
+        background-repeat: no-repeat;
+        background-size: contain;
+        background-position: center bottom;
+        background-position: 0% 70%;
+        background-color: black;
+    }
+
+    .skills-left {
+        width: 100%;
+        text-align: center;
+        padding-top: 15vw;
+    }
+
+    .skills-left h1 {
+        font-size: 10vw;
+        padding-top: 3vw;
+        text-align: center;
+        background: #777777;
+        background: linear-gradient(to top, #777777 0%, #FFFFFF 30%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .skills-right {
+        width: 100%;
+        position: relative;
+        display: flex;
+        align-items: center;
+        overflow: hidden;
+    }
+
+    .hex-container {
+        position: relative;
+        min-width: 750px;
+        min-height: 580px;
+        z-index: 60;
+    }
+
+    .hex {
+        height: 24vw;
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        position: absolute;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        flex-direction: column;
+        color: white;
+        font-weight: bold;
+        clip-path: polygon(50% -50%, 100% 50%, 50% 150%, 0 50%);
+        aspect-ratio: 1/cos(30deg);
+        transition: transform 0.3s ease-in-out;
+    }
+
+
+    /* html */
+    .hex-1 {
+        top: 24vw;
+        left: 24vw;
+    }
+
+    /* css */
+    .hex-2 {
+        top: 37.3vw;
+        left: 1.33vw;
+    }
+
+    /* js */
+    .hex-3 {
+        top: 10.67vw;
+        left: 46.67vw;
+    }
+
+    /* bs */
+    .hex-4 {
+        top: 50.67vw;
+        left: 69.33vw;
+    }
+
+    /* git */
+    .hex-5 {
+        top: 64vw;
+        left: 1.33vw;
+    }
+
+    /* figma */
+    .hex-6 {
+        top: 37.3vw;
+        left: 46.67vw;
+    }
+
+    /* web design */
+    .hex-7 {
+        top: 50.67vw;
+        left: 24vw;
+    }
+
+    /* python */
+    .hex-8 {
+        top: 77.3vw;
+        left: 24vw;
+    }
+
+    /* react */
+    .hex-9 {
+        top: 64vw;
+        left: 46.67vw;
+    }
+
+    /* tail */
+    .hex-10 {
+        top: 90.67vw;
+        left: 46.67vw;
+    }
+
+    /* TS */
+    .hex-11 {
+        top: 77.3vw;
+        left: 69.33vw;
+    }
+
+    .hex p {
+        position: absolute;
+        bottom: 6px;
+        font-family: Outfit;
+        color: white;
+        font-size: 2.8vw;
+    }
+}
+
+@media (max-width: 768px) {
+    #skills {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-direction: column;
+        gap: 6vw;
+        min-height: 70vh;
+        background: url("./img/bg.png");
+        background-repeat: no-repeat;
+        background-size: contain;
+        background-position: center bottom;
+        background-position: 0% 70%;
+        background-color: black;
+    }
+
+    .skills-left {
+        width: 100%;
+        text-align: center;
+        padding-top: 12vw;
+    }
+
+    .skills-left h2 {
+        font-size: 4vw;
+    }
+
+    .skills-left h1 {
+        font-size: 10vw;
+        padding: 0 2vw;
+        padding-top: 2vw;
+        text-align: center;
+        background: #777777;
+        background: linear-gradient(to top, #777777 0%, #FFFFFF 30%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .skills-right {
+        width: 100%;
+        position: relative;
+        display: flex;
+        align-items: center;
+        overflow: hidden;
+    }
+
+    .hex-container {
+        position: relative;
+        min-width: 850px;
+        min-height: 117.19vw;
+        z-index: 60;
+    }
+
+    .hex {
+        height: 24vw;
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        position: absolute;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        flex-direction: column;
+        color: white;
+        font-weight: bold;
+        clip-path: polygon(50% -50%, 100% 50%, 50% 150%, 0 50%);
+        aspect-ratio: 1/cos(30deg);
+        transition: transform 0.3s ease-in-out;
+    }
+
+    /* html */
+    .hex-1 {
+        top: 24vw;
+        left: 24vw;
+    }
+
+    /* css */
+    .hex-2 {
+        top: 37.3vw;
+        left: 1.33vw;
+    }
+
+    /* js */
+    .hex-3 {
+        top: 10.67vw;
+        left: 46.67vw;
+    }
+
+    /* bs */
+    .hex-4 {
+        top: 50.67vw;
+        left: 69.33vw;
+    }
+
+    /* git */
+    .hex-5 {
+        top: 64vw;
+        left: 1.33vw;
+    }
+
+    /* figma */
+    .hex-6 {
+        top: 37.3vw;
+        left: 46.67vw;
+    }
+
+    /* web design */
+    .hex-7 {
+        top: 50.67vw;
+        left: 24vw;
+    }
+
+    /* python */
+    .hex-8 {
+        top: 77.3vw;
+        left: 24vw;
+    }
+
+    /* react */
+    .hex-9 {
+        top: 64vw;
+        left: 46.67vw;
+    }
+
+    /* tail */
+    .hex-10 {
+        top: 90.67vw;
+        left: 46.67vw;
+    }
+
+    /* TS */
+    .hex-11 {
+        top: 77.3vw;
+        left: 69.33vw;
+    }
+
+    .hex p {
+        position: absolute;
+        bottom: 8px;
+        font-family: Outfit;
+        color: white;
+        font-size: 3vw;
+    }
+
+    svg.themeSVG {
+        height: 13.02vw;
+        /* width: 100px; */
+    }
+
+}

@@ -1,0 +1,138 @@
+footer {
+    background: var(--text-color);
+    color: var(--bg-color);
+    text-align: center;
+    padding: 40px 20px;
+    font-family: Outfit;
+    position: relative;
+}
+
+.follow-text {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 15px;
+    z-index: 3;
+}
+
+.footer-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    z-index: 3;
+}
+
+.footer-buttons a {
+    color: var(--bg-color);
+
+}
+
+.footer-btn {
+    padding: 10px 0;
+    width: 160px;
+    border: var(--border-footer);
+    border-radius: 20px;
+    text-decoration: none;
+    /* color: var(--bg-color); */
+    color: white;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.footer-btn:hover {
+    background: rgba(122, 122, 122, 0.589);
+}
+
+.follow-text, 
+.footer-buttons, 
+.footer-text {
+    position: relative; /* Needed for z-index to take effect */
+    z-index: 3;
+}
+
+.footer-text {
+    margin: 0 8vw;
+    font-size: 14px;
+    border-top: var(--border-footer);
+    padding-top: 30px;
+    margin-top: 20px;
+    z-index: 3;
+}
+
+.footer-content img {
+    width: 570px;    
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
+    pointer-events: none;
+}
+
+
+@media (max-width: 375px) {
+    .footer-text {
+        margin: 0 3vw;
+        font-size: 4vw;
+        border-top: var(--border-footer);
+        margin-top: 10px;
+        /* background-color: red; */
+    }
+
+    .footer-btn {
+        padding: 10px 0;
+        width: 60vw;
+    }
+
+    .footer-buttons {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-text {
+        margin: 0 3vw;
+        font-size: 3.8vw;
+        border-top: var(--border-footer);
+        margin-top: 10px;
+        /* background-color: red; */
+    }
+
+    .footer-btn {
+        padding: 10px 0;
+        width: 58vw;
+    }
+
+    .footer-buttons {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        margin-bottom: 18px;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-text {
+        margin: 0 4vw;
+        font-size: 2.5vw;
+        border-top: var(--border-footer);
+        margin-top: 12px;
+    }
+
+    .footer-btn {
+        padding: 12px 0;
+        width: 30vw;
+    }
+
+    .footer-buttons {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        margin-bottom: 15px;
+    }
+}

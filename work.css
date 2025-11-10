@@ -1,0 +1,398 @@
+.works {
+    text-align: start;
+    padding: 10px 20px;
+    font-family: Outfit;
+    background: var(--bg-color);
+    transition: background-color 0.5s ease-in-out, color 0.5s ease-in-out;
+}
+
+.works h2 {
+    padding-left: 20px;
+    padding-bottom: 25px;
+    color: var(--text-color);
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.project-name-view {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.arrow-right {
+    font-size: 1.3vw;
+    color: var(--bg-color);
+    font-family: Outfit;
+    animation: bounceside 1.5s infinite ease-in-out;
+}
+
+@keyframes bounceside {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateX(10px);
+    }
+}
+
+.pro-view span {
+    font-size: 1vw;
+    color: var(--bg-color);
+    font-family: Outfit;
+}
+
+.pro-view:hover .arrow-right {
+    color: var(--text-color);
+    transition: all .5s ease-in;
+}
+
+.pro-view:hover span {
+    color: var(--text-color);
+    transition: all .5s ease-in;
+}
+
+.pro-view {
+    background-color: var(--text-color);
+    padding: .5vw 1.5vw;
+    overflow: hidden;
+    border-radius: 50px;
+    cursor: pointer;
+    border: 1px solid var(--text-color);
+    display: flex;
+    align-items: center;
+    gap: 1vw;
+    transition: background-color 0.5s ease-in-out, color 0.5s ease-in-out;
+}
+
+.pro-view:hover {
+    background-color: var(--bg-color);
+    border: 1px solid var(--text-color);
+    transition: all .5s ease-in;
+}
+
+.project {
+    background: var(--bg-color);
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 8px 8px 21px -16px var(--shadow-color);
+    transition: transform 0.3s ease-in-out;
+    text-align: start;
+    transition: background-color 0.5s ease-in-out, color 0.5s ease-in-out;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+}
+
+.project video {
+    width: 100%;
+    border-radius: 15px;
+    overflow: hidden;
+    object-fit: cover;
+}
+
+.project h3 {
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--text-color);
+}
+
+.project h4 {
+    margin-top: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    color: rgb(131, 130, 130);
+}
+
+
+@media (max-width: 375px) {
+    .works {
+        text-align: center;
+        padding: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+    
+    .works h2 {
+        padding-left: 0;
+        padding-bottom: 25px;
+        color: var(--text-color);
+    }
+    
+    .projects {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        grid-template-rows: repeat(4, 1fr);
+        gap: 15px;
+    }
+
+    .project-name-view {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-direction: column;
+    }
+    
+    .arrow-right {
+        font-size: 4.6vw;
+        color: var(--bg-color);
+        font-family: Outfit;
+        animation: bounceside 1.5s infinite ease-in-out;
+    }
+    
+    .pro-view span {
+        font-size: 5vw;
+        color: var(--bg-color);
+        font-family: Outfit;
+    }
+    
+    .pro-view {
+        padding: 1.4vw 4.4vw;
+    }
+    
+    .pro-view:hover {
+        background-color: var(--bg-color);
+        border: 1px solid var(--text-color);
+        transition: all .5s ease-in;
+    }
+    
+    .project {
+        width: 96%;
+        background: var(--bg-color);
+        padding: 15px;
+        border-radius: 15px;
+        box-shadow: 8px 8px 21px -16px var(--shadow-color);
+        transition: transform 0.3s ease-in-out;
+        text-align: start;
+        transition: background-color 0.5s ease-in-out, color 0.5s ease-in-out;
+    }
+    
+    .project:hover {
+        transform: translateY(-5px);
+    }
+    
+    .project video {
+        width: 100%;
+        border-radius: 15px;
+        overflow: hidden;
+        object-fit: cover;
+    }
+    
+    .project h3 {
+        margin-top: 10px;
+        font-size: 18px;
+        font-weight: bold;
+        color: var(--text-color);
+        text-align: center;
+    }
+    
+    .project h4 {
+        margin-top: 10px;
+        font-size: 16px;
+        font-weight: bold;
+        color: rgb(131, 130, 130);
+        text-align: center;
+        margin-bottom: 3vw;
+    }
+}
+
+@media (max-width: 480px) {
+    .works {
+        text-align: center;
+        padding: 4vw 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+    
+    .works h2 {
+        padding-left: 0;
+        padding-bottom: 20px;
+        color: var(--text-color);
+    }
+    
+    .projects {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        grid-template-rows: repeat(4, 1fr);
+        gap: 12px;
+    }
+
+    .project-name-view {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-direction: column;
+    }
+    
+    .arrow-right {
+        font-size: 4vw;
+        color: var(--bg-color);
+        font-family: Outfit;
+        animation: bounceside 1.5s infinite ease-in-out;
+    }
+    
+    .pro-view span {
+        font-size: 4.5vw;
+        color: var(--bg-color);
+        font-family: Outfit;
+    }
+    
+    .pro-view {
+        padding: 1.2vw 4vw;
+    }
+    
+    .pro-view:hover {
+        background-color: var(--bg-color);
+        border: 1px solid var(--text-color);
+        transition: all .5s ease-in;
+    }
+    
+    .project {
+        width: 94%;
+        background: var(--bg-color);
+        padding: 14px;
+        border-radius: 14px;
+        box-shadow: 7px 7px 20px -15px var(--shadow-color);
+        transition: transform 0.3s ease-in-out;
+        text-align: start;
+        transition: background-color 0.5s ease-in-out, color 0.5s ease-in-out;
+    }
+    
+    .project:hover {
+        transform: translateY(-5px);
+    }
+    
+    .project video {
+        width: 100%;
+        border-radius: 14px;
+        overflow: hidden;
+        object-fit: cover;
+    }
+    
+    .project h3 {
+        margin-top: 10px;
+        font-size: 20px;
+        font-weight: bold;
+        color: var(--text-color);
+        text-align: center;
+    }
+    
+    .project h4 {
+        margin-top: 10px;
+        font-size: 17px;
+        font-weight: bold;
+        color: rgb(131, 130, 130);
+        text-align: center;
+        margin-bottom: 3vw;
+    }
+}
+
+@media (max-width: 768px) {
+    .works {
+        width: 100%;
+        text-align: center;
+        padding: 3vw 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .works h2 {
+        padding-left: 0;
+        padding-bottom: 24px;
+        color: var(--text-color);
+        font-size: 6vw;
+    }
+
+    .projects {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr); /* Two columns for tablet */
+        grid-template-rows: auto;
+        gap: 16px;
+        width: 100%;
+    }
+
+    .project-name-view {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-direction: column;
+    }
+
+    .arrow-right {
+        font-size: 3vw;
+        color: var(--bg-color);
+        font-family: Outfit;
+        animation: bounceside 1.5s infinite ease-in-out;
+    }
+
+    .pro-view span {
+        font-size: 3.8vw;
+        color: var(--bg-color);
+        font-family: Outfit;
+    }
+
+    .pro-view {
+        padding: 1vw 3.5vw;
+    }
+
+    .pro-view:hover {
+        background-color: var(--bg-color);
+        border: 1px solid var(--text-color);
+        transition: all .5s ease-in;
+    }
+
+    .project {
+        width: 100%;
+        background: var(--bg-color);
+        padding: 16px;
+        border-radius: 16px;
+        box-shadow: 8px 8px 20px -15px var(--shadow-color);
+        transition: transform 0.3s ease-in-out;
+        text-align: start;
+        transition: background-color 0.5s ease-in-out, color 0.5s ease-in-out;
+    }
+
+    .project:hover {
+        transform: translateY(-5px);
+    }
+
+    .project video {
+        width: 100%;
+        border-radius: 16px;
+        overflow: hidden;
+        object-fit: cover;
+    }
+
+    .project h3 {
+        margin-top: 12px;
+        font-size: 22px;
+        font-weight: bold;
+        color: var(--text-color);
+        text-align: center;
+    }
+
+    .project h4 {
+        margin-top: 10px;
+        font-size: 18px;
+        font-weight: bold;
+        color: rgb(131, 130, 130);
+        text-align: center;
+        margin-bottom: 3vw;
+    }
+}
